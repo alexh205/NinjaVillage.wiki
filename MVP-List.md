@@ -10,8 +10,10 @@ NinjaVillage is an Amazon like application:
 
 ## 2. Hosting on Render
 
-## 3. Organizations
-* Logged in users will be able to create/join organizations 
+## 3. Products
+* Logged in users will be able to 
+   **create/ edit products.
+
 
 ## 4. Channels
 * Logged in users will be able to create/join channels.
