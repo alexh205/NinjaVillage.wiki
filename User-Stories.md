@@ -40,9 +40,6 @@ While on any page of the website, I want to be able to log out and be redirected
 		As an owner of an organization, I would like to be able to add users and remove users from the organization. I would like to edit the organizations image and name, and delete the organization.  
 
 # Bonus
-
-* Mentions - As a user, I would like to be able to mention another user or users by name or username in the form of a mention (@username) while messaging in a channel, whether it is a DM or group DM. I would like to be able to remove a mention after being sent just in case it was a mistake on my part. 
-* Emojis - As a user, I would like to be able to send emoji’s within my message between a user or group of users. I would like to be able to send emojis through message with or without other text. 
-* Interactive code block - I would like to be able to send a code snippet and be able to highlight and convert it to a specific code block format that will make it easier for the receiving user to read. 
-* upload photos/ files from PC - As a user of the Buzz app, I would like to be able to upload any image I want to send, pin, or use as a profile picture, directly from my PC to the app. 
-* Pinning an image - I would like to be able to “pin” an image to a button on top of the chat, where pinned links, images, and other useful information can be found. 
+* 
+* Wish Lists - I would like to be able to create and edit wish lists to save products.
+* upload photos/ files from PC - As a user of the NinjaVillage app, I would like to be able to upload any image I want to attach an owned product or review directly from my PC to the app. 
