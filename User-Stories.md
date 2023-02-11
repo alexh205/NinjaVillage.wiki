@@ -2,9 +2,9 @@
 
 ## Sign Up
 
-* As an unregistered/ unauthorized user, I want to be able to sign up for the "BUZZ" application services via a sign-up form.
+* As an unregistered/ unauthorized user, I want to be able to sign up for the "NinjaVillage" application services via a sign-up form.
   * When I'm on the /signup page:
-    * I would like to be able to enter my email, username, and password.
+    * I would like to be able to enter my email, and password.
     * I would like the website to log me in once the form is successfully submitted.
       * So that I can seamlessly transition from being unregistered to using the site.
   * When I enter invalid data on the sign-up form:
@@ -15,12 +15,12 @@
 ## Log in
 
 * As a user, I want to be able to log in to the website via a log-in form.
-When on the /login page, I would like to enter my username/email and password as my credentials and upon submission, take me to the home page if my credentials are valid.
+When on the /login page, I would like to enter my email and password as my credentials and upon submission, take me to the home page if my credentials are valid.
 Upon entering invalid credentials I want an error message saying what input was invalid.
 
 ## Demo User
-As a user, I would like a button on both the /signup and /login pages to allow me to visit the website as a guest without having to sign up or log in.
-When on /signup or /login routes, I want to be able to click on a Demo User button that automatically logs me in and allows me to access the website as a normal user for testing purposes.
+As a user, I would like a button on the /login page/form to allow me to visit the website as a guest without having to sign up or log in.
+When on /login route, I want to be able to click on a Demo User button that automatically logs me in and allows me to access the website as a normal user for testing purposes.
 
 
 ## Log Out
@@ -28,7 +28,7 @@ When on /signup or /login routes, I want to be able to click on a Demo User butt
 As a logged in user, I want to log out via a log out button on the navigation bar.
 While on any page of the website, I want to be able to log out and be redirected to the splash page.
 
-# Messaging/ Channels
+# Products
 
 * As a logged in user, i want to be redirected to my latest sessioned organization. 
    * I want to be able to see all my associated organizations, channels, DMs, and group DMs.
