@@ -22,7 +22,6 @@ Upon entering invalid credentials I want an error message saying what input was 
 As a user, I would like a button on the /login page/form to allow me to visit the website as a guest without having to sign up or log in.
 When on /login route, I want to be able to click on a Demo User button that automatically logs me in and allows me to access the website as a normal user for testing purposes.
 
-
 ## Log Out
 
 As a logged in user, I want to log out via a log out button on the navigation bar.
@@ -30,16 +29,12 @@ While on any page of the website, I want to be able to log out and be redirected
 
 # Products
 
-* As a logged in user, i want to be redirected to my latest sessioned organization. 
-   * I want to be able to see all my associated organizations, channels, DMs, and group DMs.
-   * DMs - I want to be able to see all my DMs between users, along with the names or usernames of the other user. I would also like to edit/delete my messages.
-   * Images - I want to be able to send/edit images through DMs and channels and view older images sent. I would also like to have profile images for a specific user, channel, organization.
-   * Channels - I want to be able to create a channel to be able to message various users at any point in time. I want to also be able to delete the channel (if I am owner of channel), edit the name of the channel, and add other users to the channel. 
-   * Organization [post] - 
-		As a user, I want to be able to create my own organization.  I would like to create the organization with an image and a name.
-		As an owner of an organization, I would like to be able to add users and remove users from the organization. I would like to edit the organizations image and name, and delete the organization.  
-
-# Bonus
-* 
-* Wish Lists - I would like to be able to create and edit wish lists to save products.
-* upload photos/ files from PC - As a user of the NinjaVillage app, I would like to be able to upload any image I want to attach an owned product or review directly from my PC to the app. 
+* As a logged in user, 
+   * I want to be able to view my reviews and products.
+   * I want to be able to view items in my cart.
+   * I want to be able to view my past orders.
+* As a user, 
+   * I want to be view the home page with a footer and header components.
+   * I want to be able to search for products by their name, description, category
+   * I want to be able to filter for products by category
+   * I want to be able to view other user's stores
