@@ -30,7 +30,7 @@ While on any page of the website, I want to be able to log out and be redirected
 # Products
 
 * As a logged in user, 
-   * I want to be able to view my reviews and products.
+   * I want to be able to view my products.
    * I want to be able to view items in my cart.
    * I want to be able to view my past orders.
 * As a user, 
@@ -38,3 +38,11 @@ While on any page of the website, I want to be able to log out and be redirected
    * I want to be able to search for products by their name, description, category
    * I want to be able to filter for products by category
    * I want to be able to view other user's stores
+
+# Reviews
+
+ * As a logged in user,
+   * I want to be able to write reviews for other user's products.
+   * I want to be able to view a list of all my reviews.
+ * As a user, 
+   * I want to be able to view product reviews.
